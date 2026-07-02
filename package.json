@@ -1,0 +1,33 @@
+{
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "nodemon": "^3.1.14",
+    "pg": "^8.22.0",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.0.3"
+  },
+  "name": "lab-5-part-l",
+  "version": "1.0.0",
+  "description": "UnEarthed is a crowdsourced repo of great gift ideas for different kinds of people. In the first part of this lab, students build a site only using HTML, CSS, and JavaScript without a frontend framework. Using Express, students define request handlers and routes to the home, details, and 404 pages. The gift data displayed on the site will be fetched from a provided JSON file.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/msbnaeem/lab-5-part-l.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/msbnaeem/lab-5-part-l/issues"
+  },
+  "homepage": "https://github.com/msbnaeem/lab-5-part-l#readme"
+}
